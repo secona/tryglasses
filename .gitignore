@@ -1,2 +1,6 @@
 tryglasses
 *.o
+
+# LSP Stuff
+compile_commands.json
+.cache

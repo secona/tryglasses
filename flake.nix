@@ -18,6 +18,10 @@
             gnumake
             libepoxy
             glm
+
+            # Tools
+            bear
+            clang-tools
           ];
         };
       }

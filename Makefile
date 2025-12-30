@@ -17,4 +17,8 @@ $(TARGET): $(OBJECTS)
 clean:
 	rm -f $(OBJECTS) $(TARGET)
 
-.PHONY: all clean run
+compile_commands.json:
+	make clean
+	bear -- make all
+
+.PHONY: all clean run compile_commands.json
